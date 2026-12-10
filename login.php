@@ -1,7 +1,8 @@
 <?php
-// login.php
+// /var/www/support.myetv.tv/login.php
 // Unified Login page with OAuth integration, Ban checks, Account Approval Verification, and Remember Me
 require_once __DIR__ . '/includes/config.php';
+require_once __DIR__ . '/includes/remember_me.php';
 require_once __DIR__ . '/includes/turnstile.php';
 
 $error = '';
