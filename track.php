@@ -214,9 +214,9 @@ $activeLang = $currentLang ?? $_SESSION['lang'] ?? $_COOKIE['site_lang'] ?? $_CO
 ?>
 
 <!-- Local My-WYSIWYG Assets (CSS, i18n, JS) -->
-<link rel="stylesheet" href="/assets/vendor/my-wysiwyg/my_wysiwyg.css">
-<script src="/assets/vendor/my-wysiwyg/my_wysiwyg_i18n.js"></script>
-<script src="/assets/vendor/my-wysiwyg/my_wysiwyg.js"></script>
+<link rel="stylesheet" href="/assets/vendor/my-wysiwyg/my_wysiwyg.min.css">
+<script src="/assets/vendor/my-wysiwyg/my_wysiwyg_i18n.min.js"></script>
+<script src="/assets/vendor/my-wysiwyg/my_wysiwyg.min.js"></script>
 
 <main class="main-content">
     <div class="container my-4" style="max-width: 850px;">
